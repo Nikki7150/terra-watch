@@ -10,12 +10,15 @@ body {
 }
 
 .location-marker {
-  cursor: pointer; 
+  position: absolute;
+  transform: translate(-50%, -100%);
+  cursor: pointer;
 }
 
 .location-icon {
   font-size: 2rem;
   color: red;
+  display: block;
 }
 
 .loader {
